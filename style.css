@@ -1,0 +1,193 @@
+    /* ===== GLOBAL & NAV ===== */
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background-color: #000; 
+            color: white; 
+            padding-top: 105px;
+        }
+
+    .custom-nav-link {
+        color: #fff !important;
+        font-size: 13px !important;
+        font-weight: 500 !important;
+        letter-spacing: 1.5px;
+        position: relative;
+        padding: 5px 0 !important;
+        transition: 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    /* Professional underline hover effect */
+    .custom-nav-link::after {
+        content: "";
+        position: absolute;
+        width: 0;
+        height: 1px;
+        bottom: 0;
+        left: 0;
+        background-color: #db2d2e;
+        transition: width 0.3s ease;
+    }
+
+    .custom-nav-link:hover::after {
+        width: 100%;
+    }
+
+    .custom-nav-link:hover {
+        color: #db2d2e !important;
+    }
+
+    .navbar-brand:hover {
+        color: #fff;
+    }
+
+        .top-nav { 
+            background: black; 
+        }
+        .main-nav { 
+            background: black; 
+            border-top: 1px solid #222; 
+        }
+        .main-nav .nav-link { 
+            color: white !important; 
+            font-size: 14px; 
+            text-transform: uppercase; 
+        }
+        
+        /* ===== HERO ===== */
+        .hero {
+            background: linear-gradient(to right, rgba(0,0,0,0.8), rgba(0,0,0,0.4)), 
+                        url('image/2024_bugatti_chiron_f34_fe_110424_1600.webp');
+            background-position: center;
+            background-size: cover;
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+
+        /* ===== SERVICES ===== */
+        .services { 
+            padding: 80px 0; 
+            background: #000; /* Set to pure black */
+            border-bottom: 1px solid #222; 
+        }
+        .section-title span { 
+            color: #db2d2e; 
+            text-transform: uppercase; 
+            font-weight: 700; 
+            letter-spacing: 2px; 
+            display: block; 
+            margin-bottom: 5px; 
+        }
+        .section-title h2 { 
+            font-weight: 700; 
+            margin-bottom: 30px; 
+            color: #fff; 
+        }
+
+        .services__item {
+            background: #111; /* Dark grey cards */
+            text-align: center;
+            padding: 40px 20px;
+            border: 1px solid #222;
+            transition: all 0.3s ease;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .services__item:hover {
+            border-color: #db2d2e;
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(219, 45, 46, 0.2);
+        }
+
+        .services__item i { 
+            color: #db2d2e; 
+            margin-bottom: 20px; 
+        }
+        .services__item h5 { 
+            font-weight: 700; 
+            color: #fff; 
+        }
+        .services__item p { 
+            color: #aaa; 
+            font-size: 14px;
+        }
+        .services__item a {
+            margin-top: 15px; width: 45px; height: 45px; line-height: 45px;
+            border-radius: 50%; border: 1px solid #333; color: #db2d2e;
+            text-decoration: none; transition: 0.3s;
+        }
+        .services__item:hover a { 
+            background: #db2d2e; 
+            color: white; 
+            border-color: #db2d2e; 
+        }
+
+        /* ===== FEATURE SECTION ===== */
+        .feature { 
+            padding: 100px 0; 
+            background: #000; 
+            color: #fff; 
+        }
+        
+        .feature__text p { 
+            color: #bbb; 
+            line-height: 1.7; 
+        }
+
+        .feature__item__icon {
+            width: 80px; height: 80px;
+            background: #111; 
+            border: 1px solid #333; 
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+            font-size: 24px;
+            color: #db2d2e;
+            transition: 0.3s;
+        }
+
+        .feature__item:hover .feature__item__icon {
+            border-color: #db2d2e;
+            background: #1a1a1a;
+        }
+
+        .feature__item h6 { font-weight: 700; color: #fff; font-size: 15px; }
+
+        .primary-btn {
+            background: #db2d2e;
+            color: white;
+            padding: 12px 35px;
+            text-decoration: none;
+            font-weight: 700;
+            display: inline-block;
+            transition: 0.3s;
+            border: none;
+        }
+        .primary-btn:hover { background: white; color: black; }
+
+        /* ===== CAR CARDS (DARK THEME) ===== */
+        .custom-card {
+            background-color: #111 !important;
+            border: 1px solid #222 !important;
+            transition: 0.3s;
+        }
+        .custom-card:hover {
+            border-color: #444 !important;
+        }
+        .custom-card .card-title {
+            color: #fff !important;
+        }
+        .custom-card .card-text {
+            color: #bbb !important;
+        }
+.transition-03:hover {
+        color: #db2d2e !important;
+        transform: translateY(-3px);
+    }
